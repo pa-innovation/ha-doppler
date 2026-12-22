@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "email": "E-Mail-Adresse",
+          "password": "Passwort"
+        }
+      }
+    },
+    "error": {
+      "auth": "E-Mail-Adresse oder Passwort ist falsch."
+    },
+    "abort": {
+      "already_configured": "Das Konto ist bereits eingerichtet"
+    }
+  },
+  "device_automation": {
+    "trigger_type": {
+      "sandman_doppler_button_pressed": "Smart Button {subtype} gedrückt"
+    }
+  }
+}
